@@ -1,0 +1,40 @@
+Copyright (c) 2026 CodringherAndFenn. All rights reserved.
+
+PROPRIETARY SOFTWARE LICENSE
+
+This repository and everything in it -- source code, the AsciiAdventurers
+game, the engine it runs on, design documents, art, text, sound and music
+(together, the "Software") -- is the confidential and proprietary property of
+the copyright holder named above (the "Owner").
+
+1. No licence is granted. No permission is given to use, copy, modify,
+   merge, publish, distribute, sublicense, sell, or create derivative works
+   of the Software, in whole or in part, in any form, without the Owner's
+   prior written permission.
+
+2. Test builds. Compiled builds of the game that the Owner makes available
+   for testing may be downloaded and played for personal, non-commercial
+   evaluation only. They may not be redistributed, reverse engineered,
+   decompiled, modified or used to create other works, and that permission
+   can be withdrawn at any time.
+
+3. No transfer of rights. Access to the Software, however obtained, does not
+   transfer any ownership or intellectual property rights. All rights not
+   expressly granted in writing are reserved by the Owner.
+
+4. Third-party components. Parts of the Software that come from others stay
+   under their own licences, which this notice does not change, including:
+   the VT323 font (SIL Open Font License 1.1, see
+   EngineASCII/narrative_engine/assets/fonts/OFL-VT323.txt), and, in
+   compiled builds, Python, pygame-ce, SDL and NumPy under their respective
+   licences.
+
+5. No warranty. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY
+   KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN
+   NO EVENT SHALL THE OWNER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+   LIABILITY ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR ITS
+   USE.
+
+For permission requests, contact the Owner through
+https://github.com/CodringherAndFenn.
